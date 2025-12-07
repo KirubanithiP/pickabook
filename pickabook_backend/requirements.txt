@@ -1,0 +1,14 @@
+Django>=4.2
+djangorestframework
+Pillow
+opencv-python
+numpy
+django-cors-headers
+gunicorn
+python-dotenv
+replicate
+requests
+django-storages
+boto3
+dj-database-url
+psycopg2-binary
